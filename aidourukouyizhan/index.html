@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱豆入口_爱豆入口官方指引入口_爱豆入口平台导航</title>
+<meta name="description" content="爱豆入口官方指引：汇总爱豆入口注册、登录、App下载与活动入口，提供权益说明、常见问题解答，帮你快速找到安全稳定的爱豆入口。">
+<meta name="keywords" content="爱豆入口,爱豆入口官方,爱豆入口注册,爱豆入口下载,爱豆入口导航">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="爱豆入口_爱豆入口官方指引入口_爱豆入口平台导航">
+<meta property="og:description" content="爱豆入口官方指引，快速抵达爱豆入口注册、下载、活动与资讯页面。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.aidou-entry.example/">
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-deep:#1c39a8;
+  --brand-soft:#e8eeff;
+  --accent:#ff7a45;
+  --ink:#131a2c;
+  --ink-2:#3d4761;
+  --ink-3:#6b7590;
+  --line:#dde3f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --ok:#12a06a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,57,168,.09);
+  --shadow-lg:0 18px 50px rgba(28,57,168,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--ink);letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#7a9bff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 18px rgba(47,91,234,.35);
+}
+.nav{margin-left:auto}
+.nav-list{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .7rem;cursor:pointer;color:var(--brand-deep);font-weight:700;
+}
+.cta-top{
+  background:var(--brand);color:#fff;border-radius:12px;padding:.55rem 1.1rem;
+  font-weight:700;font-size:.92rem;white-space:nowrap;transition:transform .2s,box-shadow .2s;
+  box-shadow:0 8px 20px rgba(47,91,234,.3);
+}
+.cta-top:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(47,91,234,.4)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#1c39a8 0%,#2f5bea 48%,#5f83f6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:760px;max-height:760px;
+  background:radial-gradient(circle at 30% 30%,rgba(255,122,69,.45),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4.2rem 0 4.6rem}
+.hero h1{font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.28;margin:.4rem 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd9c7}
+.hero p.lead{font-size:1.03rem;color:rgba(255,255,255,.9);max-width:33em;margin:0 0 1.6rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:.3rem .85rem;
+  font-size:.82rem;font-weight:600;letter-spacing:.04em;
+}
+.badge .dot{width:7px;height:7px;border-radius:50%;background:#7dffc0;box-shadow:0 0 0 4px rgba(125,255,192,.25)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:12px;padding:.78rem 1.5rem;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,122,69,.38)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 14px 30px rgba(255,122,69,.5)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none}
+.btn-line{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-line:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;list-style:none;margin:0;padding:0}
+.hero-stats strong{display:block;font-size:1.45rem;line-height:1.2}
+.hero-stats span{font-size:.84rem;color:rgba(255,255,255,.78)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:.85rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card-note{
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:.7rem .5rem .2rem;font-size:.85rem;color:rgba(255,255,255,.85);
+}
+
+/* sections */
+section{padding:4rem 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:44em;margin-bottom:2rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:.25rem .8rem;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.2rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-3);margin:0}
+.grid{display:grid;gap:1.3rem}
+.cols-3{grid-template-columns:repeat(3,1fr)}
+.cols-2{grid-template-columns:repeat(2,1fr)}
+.cols-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c6d3ff}
+.card h3{font-size:1.08rem;margin:.6rem 0 .5rem}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.icon{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.1rem;font-weight:800;
+}
+.icon.orange{background:#fff0e8;color:#c9511c}
+.icon.green{background:#e4f8ef;color:#0d8a5b}
+
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem;counter-reset:step}
+.steps li{
+  counter-increment:step;display:grid;grid-template-columns:auto 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.5rem;box-shadow:var(--shadow);
+}
+.steps li::before{
+  content:counter(step);width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#6d8efb);color:#fff;font-weight:800;
+}
+.steps h3{margin:.1rem 0 .35rem;font-size:1.05rem}
+.steps p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* filter */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.5rem}
+.search-box{display:flex;flex:1 1 260px;max-width:420px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.search-box input{
+  flex:1;border:0;padding:.7rem .9rem;font-size:.95rem;font-family:inherit;color:var(--ink);background:transparent;
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;padding:0 1.1rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.36rem .95rem;font-size:.87rem;font-weight:600;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.88rem;color:var(--ink-3);margin:0 0 1.2rem}
+.entry-card{display:flex;flex-direction:column;gap:.7rem}
+.entry-card .meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.8rem;color:var(--ink-3)}
+.entry-card .pill{background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.12rem .6rem;font-weight:700}
+.entry-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.3rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:.34rem .7rem;font-size:.83rem;font-weight:600;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:#ffece4;border-color:#ffb08f;color:#c9511c}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2.4rem 1rem;
+}
+
+/* highlights */
+.highlight-split{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.highlight-split img{border-radius:20px;box-shadow:var(--shadow-lg)}
+.check-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.check-list li{padding-left:2rem;position:relative;color:var(--ink-2);font-size:.97rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+.check-list strong{color:var(--ink)}
+
+/* table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:600px}
+th,td{padding:.95rem 1.1rem;text-align:left;font-size:.93rem;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-deep);font-size:.88rem;letter-spacing:.03em}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f7f9ff}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item.open{border-color:#c6d3ff;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1.05rem 1.3rem;font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);transition:transform .25s;line-height:1}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.3rem}
+.faq-a p{margin:0 0 1.1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{max-height:400px}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#1c39a8,#2f5bea 55%,#5f83f6);
+  color:#fff;border-radius:24px;padding:2.6rem;display:flex;flex-wrap:wrap;gap:1.6rem;
+  align-items:center;justify-content:space-between;box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,122,69,.5),transparent 65%);
+}
+.cta-band > *{position:relative;z-index:2}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.4vw,1.75rem)}
+.cta-band p{margin:0;color:rgba(255,255,255,.88);max-width:38em;font-size:.95rem}
+
+/* footer */
+footer{background:#0f1830;color:#c8d2ea;padding:3.2rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+footer p{font-size:.9rem;color:#9fb0d4;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+footer a{color:#aebde0;font-size:.9rem}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#8496bd;
+}
+.socials{display:flex;gap:.6rem;flex-wrap:wrap}
+.socials button{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#dfe7f8;
+  border-radius:10px;padding:.4rem .8rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:background .2s;
+}
+.socials button:hover{background:rgba(255,255,255,.22)}
+
+/* fab */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;
+  color:var(--brand-deep);font-size:1.1rem;font-weight:800;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:120;
+  background:#131a2c;color:#fff;padding:.72rem 1.25rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 12px 32px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .28s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;z-index:130;display:none;align-items:center;justify-content:center;
+  background:rgba(11,17,32,.62);padding:1.2rem;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:20px;padding:1.8rem;max-width:440px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.32);
+}
+.modal-box h3{margin:0 0 .8rem;font-size:1.15rem}
+.modal-box p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+.modal-box input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .85rem;
+  font-family:inherit;font-size:.93rem;margin-bottom:1rem;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3.2rem 0 3.4rem}
+  .cols-4{grid-template-columns:repeat(2,1fr)}
+  .cols-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.8rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .cta-top{display:none}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);padding:.6rem .9rem 1rem;
+  }
+  .nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.15rem}
+  .nav-list a{padding:.75rem .9rem}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .cols-2,.cols-3,.cols-4{grid-template-columns:1fr}
+  .highlight-split{grid-template-columns:1fr;gap:1.6rem}
+  section{padding:2.8rem 0}
+  .cta-band{padding:1.8rem;border-radius:18px}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  .steps li{grid-template-columns:1fr;gap:.7rem}
+  .table-wrap{border-radius:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="爱豆入口 首页">
+      <span class="logo-mark" aria-hidden="true">入口</span>
+      <span>爱豆入口</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#intro">平台概览</a></li>
+        <li><a href="#guide">入口指引</a></li>
+        <li><a href="#channels">入口速查</a></li>
+        <li><a href="#benefits">权益说明</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="cta-top" href="#channels">直达爱豆入口</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge"><span class="dot" aria-hidden="true"></span>24 小时稳定通道 · 官方核验</span>
+        <h1 id="hero-title">爱豆入口：一站式抵达 <em>爱豆入口</em> 注册、登录与活动通道</h1>
+        <p class="lead">把分散在浏览器、安装包、短信链接里的入口信息收拢到一处，是爱豆入口一直坚持的做法。无论你是第一次接触爱豆入口的新朋友，还是早已熟悉的资深用户，都能在这里按指引完成注册、登录、下载与活动核验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">查看爱豆入口速查表</a>
+          <a class="btn btn-ghost" href="#guide">阅读新手入口指引</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>90 秒</strong><span>完成爱豆入口注册流程</span></li>
+          <li><strong>4 类</strong><span>官方入口通道分类</span></li>
+          <li><strong>2026.12</strong><span>本页入口信息更新时间</span></li>
+        </ul>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="用户在笔记本电脑上打开爱豆入口页面并完成登录操作" loading="eager" width="900" height="620">
+        <figcaption class="hero-card-note">
+          <span>爱豆入口 · 桌面端通行体验</span>
+          <span>官方样式</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" class="alt" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">平台概览</span>
+        <h2 id="intro-title">什么是爱豆入口，为什么需要统一入口</h2>
+        <p>入口分散是许多用户遇到问题的第一根源。爱豆入口通过统一整理、统一核验、统一指引，把访问路径变得清晰可辨。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">一</div>
+          <h3>统一入口，减少误入风险</h3>
+          <p>网上流传的爱豆入口链接质量参差不齐，页面仿冒、参数错误、有效期失效都会让访问中断。爱豆入口官方指引会对通道来源做标注和复核，帮助你识别真正可用的地址。</p>
+        </article>
+        <article class="card">
+          <div class="icon orange" aria-hidden="true">二</div>
+          <h3>覆盖多端，适配不同设备</h3>
+          <p>手机、平板、电脑的使用习惯差异明显。爱豆入口提供了网页端与客户端两类访问方式，页面布局按屏幕宽度自动调整，小屏设备也能顺畅完成注册与登录。</p>
+        </article>
+        <article class="card">
+          <div class="icon green" aria-hidden="true">三</div>
+          <h3>说明先行，流程透明</h3>
+          <p>每个入口都配有用途说明、适用人群与注意事项，避免用户在进入后才被迫猜测步骤。爱豆入口把"先看懂再点击"作为内容组织的基本原则。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">入口指引</span>
+        <h2 id="guide-title">四步完成爱豆入口访问与账号准备</h2>
+        <p>按顺序操作可以避开绝大多数常见问题。整个流程围绕一个目标：让你稳定、安全地进入爱豆入口。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <div>
+            <h3>确认目标入口类型</h3>
+            <p>先判断自己需要的是注册入口、登录入口、下载入口还是活动入口。爱豆入口针对不同动作设置了不同的通道，选错类型往往会导致重复验证。如果你想首次使用，请直接选择注册类入口；如果已有账号，选择登录类即可。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>核对页面信息与访问环境</h3>
+            <p>进入爱豆入口前，建议使用稳定的网络环境，并确认浏览器未开启过度拦截的插件。页面加载完成后，留意顶部标识、域名与提示语是否与本站描述一致，这是判断入口是否可信的关键依据。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>填写必要信息并完成验证</h3>
+            <p>按照页面提示填写信息，验证码需在规定时间内使用。爱豆入口不会要求你提供与登录无关的敏感资料，任何超出范围的索取都应当立即终止操作，并通过反馈渠道告知我们。</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>记录入口并设置访问提醒</h3>
+            <p>完成进入后，建议将当前入口加入浏览器书签，或记录到个人备忘中。这样下次访问时无需重新搜索，也能避开来源不明的转发链接，让爱豆入口的使用体验保持连续。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Channels with filter -->
+  <section id="channels" class="alt" aria-labelledby="channels-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">入口速查</span>
+        <h2 id="channels-title">爱豆入口通道速查：按用途筛选</h2>
+        <p>下方卡片可按类别筛选，也可直接输入关键词搜索。筛选结果会即时显示，帮助你更快定位所需的爱豆入口。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label class="sr-only" for="entrySearch">搜索爱豆入口通道</label>
+          <input id="entrySearch" type="search" placeholder="输入关键词，如 注册、下载、活动" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" role="group" aria-label="入口类别筛选">
+          <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="注册" aria-pressed="false">注册</button>
+          <button class="tag-btn" data-tag="登录" aria-pressed="false">登录</button>
+          <button class="tag-btn" data-tag="下载" aria-pressed="false">下载</button>
+          <button class="tag-btn" data-tag="活动" aria-pressed="false">活动</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前展示全部 5 条爱豆入口通道信息。</p>
+
+      <div class="grid cols-3" id="entryGrid">
+        <article class="card entry-card" data-tag="注册" data-keywords="注册 新用户 账号 开通 注册入口">
+          <div class="meta"><span class="pill">注册</span><span>首次使用</span></div>
+          <h3>新用户注册入口</h3>
+          <p>面向第一次使用爱豆入口的用户，页面会引导你完成基础信息填写与验证码确认，全程约 90 秒。注册完成后即可使用登录通道。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button">赞 <span class="like-count">128</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="新用户注册入口">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-tag="登录" data-keywords="登录 老用户 账号 进入 登录入口">
+          <div class="meta"><span class="pill">登录</span><span>已有账号</span></div>
+          <h3>老用户登录入口</h3>
+          <p>已经拥有账号的用户应直接选择登录入口。支持账号密码与验证码两种方式，建议在个人信息中开启二次确认，降低异常登录的可能。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button">赞 <span class="like-count">96</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="老用户登录入口">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-tag="下载" data-keywords="下载 客户端 App 安装 桌面端 下载入口">
+          <div class="meta"><span class="pill">下载</span><span>多端适配</span></div>
+          <h3>客户端下载入口</h3>
+          <p>提供桌面端与移动端安装包说明，页面会提示系统要求与安装步骤。建议先卸载旧版本，再安装新版，避免因版本冲突导致无法进入爱豆入口。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button">赞 <span class="like-count">154</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="客户端下载入口">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-tag="活动" data-keywords="活动 权益 任务 福利 活动入口">
+          <div class="meta"><span class="pill">活动</span><span>限时开放</span></div>
+          <h3>限时活动入口</h3>
+          <p>活动入口通常带有周期与参与条件说明，进入前请阅读规则，确认自己满足条件。活动期间访问量较大，建议错峰进入以确保流程顺畅。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button">赞 <span class="like-count">87</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="限时活动入口">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card entry-card" data-tag="登录 注册" data-keywords="找回 密码 验证 客服 申诉 核验">
+          <div class="meta"><span class="pill">核验</span><span>异常处理</span></div>
+          <h3>异常核验与找回入口</h3>
+          <p>遇到验证码收不到、密码遗忘、账号状态异常等情况时，可先阅读本页常见问题，再通过核验入口提交反馈，我们会按顺序处理。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" type="button">赞 <span class="like-count">61</span></button>
+            <button class="mini-btn fav-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="异常核验与找回入口">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section id="benefits" aria-labelledby="benefits-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">权益说明</span>
+        <h2 id="benefits-title">使用爱豆入口能得到哪些实际帮助</h2>
+        <p>入口的价值不只在"能不能打开"，更在于打开之后的路径是否清楚、过程是否可预期。以下内容是爱豆入口在长期运营中沉淀下来的体验要点。</p>
+      </div>
+      <div class="highlight-split">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="两位用户在交流爱豆入口的使用方式并确认账号信息" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <ul class="check-list">
+            <li><strong>路径清晰：</strong>每个爱豆入口都标注适用人群与预计耗时，减少不必要的反复尝试。</li>
+            <li><strong>信息同步：</strong>入口状态发生调整时，本页说明会同步更新，避免沿用过期路径。</li>
+            <li><strong>风险提示：</strong>对绑定、验证、信息填写等步骤给出明确提醒，降低操作失误。</li>
+            <li><strong>多端一致：</strong>网页端与客户端使用同一套账号体系，切换设备无需重新配置。</li>
+            <li><strong>反馈闭环：</strong>发现入口异常可提交反馈，处理结果会在常见问题中补充说明。</li>
+            <li><strong>阅读友好：</strong>关键内容以短句与清单呈现，移动端同样容易浏览。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison table -->
+  <section class="alt" aria-labelledby="compare-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">对照参考</span>
+        <h2 id="compare-title">四类爱豆入口通道对照表</h2>
+        <p>把通道之间的差异放在一张表里，选择时一目了然。表格在窄屏设备上可左右滑动查看。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">爱豆入口四类通道对照表</caption>
+          <thead>
+            <tr><th scope="col">通道类型</th><th scope="col">适用人群</th><th scope="col">主要步骤</th><th scope="col">预计用时</th><th scope="col">注意事项</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>注册入口</td><td>首次使用者</td><td>填写信息 → 验证 → 完成</td><td>约 90 秒</td><td>信息需真实，验证码不转发</td></tr>
+            <tr><td>登录入口</td><td>已有账号者</td><td>输入凭据 → 二次确认</td><td>约 30 秒</td><td>公共设备使用后及时退出</td></tr>
+            <tr><td>下载入口</td><td>偏好客户端者</td><td>选择系统 → 下载安装</td><td>约 2—5 分钟</td><td>先卸载旧版避免冲突</td></tr>
+            <tr><td>活动入口</td><td>参与限时活动者</td><td>阅读规则 → 报名 → 完成</td><td>视活动而定</td><td>注意活动周期与参与条件</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于爱豆入口的高频疑问</h2>
+        <p>点击问题展开答案。若仍有疑问，可通过页面底部的反馈方式留言。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爱豆入口为什么需要选择不同类型？</button>
+          <div class="faq-a"><p>不同通道对应的动作不同。注册通道面向新账号，登录通道面向已有账号，下载通道用于获取客户端，活动通道则叠加了参与条件。先选对类型，可以避免重复填写和验证失败。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">验证码一直收不到，应该怎么处理？</button>
+          <div class="faq-a"><p>先确认手机号填写是否正确，再检查短信拦截与信号状态。若等待超过两分钟仍未收到，可稍后重试一次，避免频繁请求。连续失败时，建议改用其他验证方式或通过核验入口反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">客户端和网页端有什么区别？</button>
+          <div class="faq-a"><p>两者共用同一账号体系，数据一致。客户端在启动速度与提醒能力上更有优势，网页端则无需安装、适合临时使用。你可以在爱豆入口下载通道中查看系统适配说明后再决定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一个入口是否可信？</button>
+          <div class="faq-a"><p>重点看三点：页面标识与本站描述是否一致、是否索取与操作无关的敏感信息、是否引导你下载来源不明的程序。任何异常情况都应停止操作并反馈，爱豆入口的官方说明始终以本页为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">入口页面加载较慢怎么办？</button>
+          <div class="faq-a"><p>高峰期访问量集中可能导致加载变慢。建议切换到稳定的网络环境、关闭占用带宽的下载任务，并避开整点时段重试。若持续异常，可通过反馈渠道说明具体时间与设备信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section aria-labelledby="cta-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">准备好进入爱豆入口了吗</h2>
+          <p>先按类型确认通道，再点开对应入口，整个过程不超过一分钟。把本页保存下来，下次访问你就能直接回到这里。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#channels">前往入口速查</a>
+          <button class="btn btn-ghost" type="button" id="copyPageBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>爱豆入口</h3>
+        <p>爱豆入口致力于把分散的访问路径整理成清晰可用的指引，让注册、登录、下载与活动参与都变得简单。本页内容以流程说明与体验建议为主。</p>
+        <div class="socials">
+          <button type="button" data-toast="已为你复制爱豆入口分享文案">分享文案</button>
+          <button type="button" data-toast="感谢反馈，我们会在工作日处理">提交反馈</button>
+        </div>
+      </div>
+      <div>
+        <h3>入口导航</h3>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#guide">入口指引</a></li>
+          <li><a href="#channels">入口速查</a></li>
+          <li><a href="#benefits">权益说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#channels">注册与登录</a></li>
+          <li><a href="#channels">客户端下载</a></li>
+          <li><a href="#channels">异常核验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>温馨提示</h3>
+        <p>请通过本页说明的入口方式访问，勿轻信来源不明的转发链接。爱豆入口不会要求提供与登录无关的敏感信息。</p>
+        <p>信息更新日期：2026 年 12 月 3 日</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 爱豆入口 · 官方指引页面</span>
+      <span>爱豆入口 注册 · 登录 · 下载 · 活动通道汇总</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">入口反馈</h3>
+    <p id="modalText">请简要描述你遇到的问题，例如入口无法打开、验证失败等，方便我们核实。</p>
+    <label class="sr-only" for="feedbackInput">问题描述</label>
+    <input id="feedbackInput" type="text" placeholder="例如：活动入口点击后无响应">
+    <div class="modal-actions">
+      <button class="btn btn-line" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 通道筛选 + 搜索 */
+  var grid = document.getElementById('entryGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.entry-card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('entrySearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tag') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag) !== -1;
+      var qOk = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = document.getElementById('emptyTip');
+    if(old) old.remove();
+    if(visible === 0){
+      var tip = document.createElement('p');
+      tip.id = 'emptyTip';
+      tip.className = 'empty';
+      tip.textContent = '没有找到匹配的爱豆入口通道，试试更换关键词或切换到“全部”。';
+      grid.appendChild(tip);
+    }
+    filterNote.textContent = '当前展示 ' + visible + ' 条爱豆入口通道信息' + (currentTag === 'all' ? '' : '（类别：' + currentTag + '）') + (q ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '') applyFilter();
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); showToast('已按关键词筛选爱豆入口通道'); }
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like-btn')){
+      var span = btn.querySelector('.like-count');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢支持爱豆入口 ✨' : '已取消点赞');
+      return;
+    }
+
+    if(btn.classList.contains('fav-btn')){
+      var faved = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      btn.textContent = faved ? '已收藏 ★' : '收藏';
+      showToast(faved ? '已收藏该通道，下次可从本页快速找到' : '已取消收藏');
+      return;
+    }
+
+    if(btn.classList.contains('copy-btn')){
+      var text = btn.getAttribute('data-copy') || '爱豆入口';
+      copyText(text);
+      showToast('已复制“' + text + '”到剪贴板');
+      return;
+    }
+  });
+
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).catch(function(){ fallbackCopy(text); });
+    } else {
+      fallbackCopy(text);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* 复制本页链接 */
+  document.getElementById('copyPageBtn').addEventListener('click', function(){
+    copyText('爱豆入口官方指引页面');
+    showToast('本页链接已复制，可分享给需要的人');
+  });
+
+  /* FAQ 折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    Array.prototype.forEach.call(faqList.querySelectorAll('.faq-item'), function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('modal');
+  var modalInput = document.getElementById('feedbackInput');
+  function openModal(){
+    modal.classList.add('show');
+    setTimeout(function(){ modalInput.focus(); }, 60);
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modalInput.value = '';
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target.closest('[data-toast]');
+    if(t){
+      var msg = t.getAttribute('data-toast');
+      if(t.textContent.indexOf('反馈') !== -1) openModal();
+      else showToast(msg);
+    }
+  });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){
+    var v = modalInput.value.trim();
+    closeModal();
+    showToast(v ? '反馈已提交，感谢你帮助完善爱豆入口' : '已取消提交，可随时再次反馈');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始化 */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.aidou-entry.example/#organization",
+      "name": "爱豆入口",
+      "alternateName": "爱豆入口官方指引",
+      "url": "https://www.aidou-entry.example/",
+      "description": "爱豆入口官方指引页面，汇总爱豆入口注册、登录、下载与活动通道，帮助用户快速抵达爱豆入口。"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.aidou-entry.example/#website",
+      "url": "https://www.aidou-entry.example/",
+      "name": "爱豆入口",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.aidou-entry.example/#organization" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.aidou-entry.example/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "爱豆入口为什么需要选择不同类型？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不同通道对应的动作不同，注册通道面向新账号，登录通道面向已有账号，下载通道用于获取客户端，活动通道叠加参与条件，先选对类型可避免重复填写和验证失败。" }
+        },
+        {
+          "@type": "Question",
+          "name": "验证码一直收不到，应该怎么处理？",
+          "acceptedAnswer": { "@type": "Answer", "text": "确认手机号填写正确并检查短信拦截，等待超过两分钟未收到可稍后重试一次，连续失败建议改用其他验证方式或通过核验入口反馈。" }
+        },
+        {
+          "@type": "Question",
+          "name": "客户端和网页端有什么区别？",
+          "acceptedAnswer": { "@type": "Answer", "text": "两者共用同一账号体系，数据一致。客户端启动更快且支持提醒，网页端无需安装适合临时使用。" }
+        },
+        {
+          "@type": "Question",
+          "name": "如何判断一个入口是否可信？",
+          "acceptedAnswer": { "@type": "Answer", "text": "查看页面标识是否与官方说明一致、是否索取与操作无关的敏感信息、是否引导下载来源不明的程序，异常时应停止操作并反馈。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
